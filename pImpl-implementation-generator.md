@@ -45,4 +45,5 @@ void SomeClass::Foo()
 ```
 
 The problem is obvious. Source file with public class implementation contains a lot of boilerplate code. Because of implementation of the public class methods is trivial: makes call of the corresponding method of the 'private' class and passes arguments to it. But then you change the interface of the 'public' class you should make the appropriate changes in the file with public class methods implementation: add/remove/reorder params, change return types, add or remove methods. And you should do it carefully.
+
 Now, the code generation tool can do it for you! It analyzes the 'public' class interface and generates appropriate and suitable implementations of its methods. It's simple!
